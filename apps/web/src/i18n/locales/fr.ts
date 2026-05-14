@@ -565,6 +565,7 @@ export const fr: Dict = {
   'chat.comments.placeholder': 'Commenter cet élément…',
   'chat.comments.addSend': 'Ajouter et envoyer',
   'chat.comments.updateSend': 'Mettre à jour et envoyer',
+  'chat.comments.sendToChat': 'Envoyer au chat',
   'chat.comments.removeAttachment': 'Retirer le commentaire attaché',
   'chat.comments.removeAttachmentAria': 'Retirer le commentaire attaché pour {name}',
   'chat.conversationsTitle': 'Conversations',
