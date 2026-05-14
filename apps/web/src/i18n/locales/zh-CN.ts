@@ -784,6 +784,8 @@ export const zhCN: Dict = {
   'designFiles.showMore': '再显示 {n} 个',
   'designFiles.kindHtml': 'HTML 页面',
   'designFiles.kindImage': '图片',
+  'designFiles.kindVideo': '视频',
+  'designFiles.kindAudio': '音频',
   'designFiles.kindSketch': '草图',
   'designFiles.kindText': '文本',
   'designFiles.kindCode': '脚本',

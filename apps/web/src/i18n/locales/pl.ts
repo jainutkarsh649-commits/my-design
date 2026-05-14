@@ -700,6 +700,8 @@ export const pl: Dict = {
   'designFiles.showMore': 'Pokaż +{n} więcej',
   'designFiles.kindHtml': 'Strona HTML',
   'designFiles.kindImage': 'Obraz',
+  'designFiles.kindVideo': 'Wideo',
+  'designFiles.kindAudio': 'Audio',
   'designFiles.kindSketch': 'Szkic',
   'designFiles.kindText': 'Tekst',
   'designFiles.kindCode': 'Skrypt',

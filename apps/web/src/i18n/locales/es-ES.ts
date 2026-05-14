@@ -589,6 +589,8 @@ export const esES: Dict = {
   'designFiles.showMore': 'Mostrar +{n} más',
   'designFiles.kindHtml': 'Página HTML',
   'designFiles.kindImage': 'Imagen',
+  'designFiles.kindVideo': 'Vídeo',
+  'designFiles.kindAudio': 'Audio',
   'designFiles.kindSketch': 'Boceto',
   'designFiles.kindText': 'Texto',
   'designFiles.kindCode': 'Script',

@@ -700,6 +700,8 @@ export const hu: Dict = {
   'designFiles.showMore': '+{n} további megjelenítése',
   'designFiles.kindHtml': 'HTML oldal',
   'designFiles.kindImage': 'Kép',
+  'designFiles.kindVideo': 'Videó',
+  'designFiles.kindAudio': 'Hang',
   'designFiles.kindSketch': 'Vázlat',
   'designFiles.kindText': 'Szöveg',
   'designFiles.kindCode': 'Szkript',

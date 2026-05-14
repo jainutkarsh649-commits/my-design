@@ -588,6 +588,8 @@ export const de: Dict = {
   'designFiles.showMore': '+{n} weitere anzeigen',
   'designFiles.kindHtml': 'HTML-Seite',
   'designFiles.kindImage': 'Bild',
+  'designFiles.kindVideo': 'Video',
+  'designFiles.kindAudio': 'Audio',
   'designFiles.kindSketch': 'Sketch',
   'designFiles.kindText': 'Text',
   'designFiles.kindCode': 'Skript',

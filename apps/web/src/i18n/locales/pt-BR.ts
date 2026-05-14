@@ -722,6 +722,8 @@ export const ptBR: Dict = {
   'designFiles.showMore': 'Mostrar +{n} mais',
   'designFiles.kindHtml': 'Página HTML',
   'designFiles.kindImage': 'Imagem',
+  'designFiles.kindVideo': 'Vídeo',
+  'designFiles.kindAudio': 'Áudio',
   'designFiles.kindSketch': 'Esboço',
   'designFiles.kindText': 'Texto',
   'designFiles.kindCode': 'Script',

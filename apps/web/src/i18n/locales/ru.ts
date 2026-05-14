@@ -722,6 +722,8 @@ export const ru: Dict = {
   'designFiles.showMore': 'Показать ещё +{n}',
   'designFiles.kindHtml': 'HTML страница',
   'designFiles.kindImage': 'Изображение',
+  'designFiles.kindVideo': 'Видео',
+  'designFiles.kindAudio': 'Аудио',
   'designFiles.kindSketch': 'Эскиз',
   'designFiles.kindText': 'Текст',
   'designFiles.kindCode': 'Скрипт',

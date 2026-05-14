@@ -724,6 +724,8 @@ export const uk: Dict = {
   'designFiles.kindHtml': 'Веб-сторінка',
   'designFiles.kindLiveArtifact': 'Live-артефакт',
   'designFiles.kindImage': 'Зображення',
+  'designFiles.kindVideo': 'Відео',
+  'designFiles.kindAudio': 'Аудіо',
   'designFiles.kindSketch': 'Ескіз',
   'designFiles.kindText': 'Текст',
   'designFiles.kindCode': 'Скрипт',

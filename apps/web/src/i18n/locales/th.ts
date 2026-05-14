@@ -669,6 +669,8 @@ export const th: Dict = {
   'designFiles.showMore': 'เปิดดูอีก +{n}',
   'designFiles.kindHtml': 'ไฟล์ HTML',
   'designFiles.kindImage': 'รูปภาพ',
+  'designFiles.kindVideo': 'วิดีโอ',
+  'designFiles.kindAudio': 'เสียง',
   'designFiles.kindSketch': 'ภาพวาดร่าง',
   'designFiles.kindText': 'ข้อความ',
   'designFiles.kindCode': 'สคริปต์โค้ด',

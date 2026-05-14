@@ -814,6 +814,8 @@ export const id: Dict = {
   'designFiles.showMore': 'Tampilkan +{n} lagi',
   'designFiles.kindHtml': 'Halaman HTML',
   'designFiles.kindImage': 'Gambar',
+  'designFiles.kindVideo': 'Video',
+  'designFiles.kindAudio': 'Audio',
   'designFiles.kindSketch': 'Sketsa',
   'designFiles.kindText': 'Teks',
   'designFiles.kindCode': 'Skrip',
